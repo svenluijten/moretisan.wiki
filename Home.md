@@ -1,3 +1,3 @@
-Welcome to the Moretisan wiki!
+# Home
 
-Use the sidebar to navigate through the various Moretisan components. There will be more in the future :smile: 
+Welcome to the Moretisan Wiki. Use the sidebar to navigate through the various components this package houses.
