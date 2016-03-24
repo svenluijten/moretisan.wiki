@@ -9,6 +9,14 @@ php artisan make:view index
 
 This will create an empty `index.blade.php` located at `resources/views/index.blade.php`.
 
+You can also use the dot-notation to create views inside subfolders:
+
+```bash
+php artisan make:view pages.index
+```
+
+This will create a view at `resources/views/pages/index.blade.php`.
+
 ## Options
 
 ### --extends
