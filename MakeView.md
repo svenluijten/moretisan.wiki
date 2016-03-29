@@ -52,7 +52,7 @@ Adds a ready-to-go section to the view.
 php artisan make:view index --directory=some/path/
 ```
 
-Here you can define the location of your views (defaults to /resources/views).
+Here you can define the location of your views (defaults to `/resources/views`).
 
 ### --extension
 
